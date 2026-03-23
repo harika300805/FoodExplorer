@@ -27,5 +27,3 @@ A web application to search, filter, and explore food products using the OpenFoo
 ## API Used
 [OpenFoodFacts API](https://world.openfoodfacts.org/)
 
-## Time Taken
-[Add your time here]
